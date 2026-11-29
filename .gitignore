@@ -13,3 +13,6 @@ nimbledeps/
 .idea/
 Thumbs.db
 .DS_Store
+
+# Devin local automation
+.devin/
