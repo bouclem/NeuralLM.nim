@@ -2,6 +2,8 @@
 
 A Nim library written fully from scratch.
 
+The name: **Neural** + **LM** (language model) + **.nim** (inspired by the `.cpp` in llama.cpp).
+
 **Owner:** Sqersters
 
 ## About
