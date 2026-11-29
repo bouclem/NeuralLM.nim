@@ -1,0 +1,15 @@
+# Nim build artifacts
+nimcache/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Nimble
+nimbledeps/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
