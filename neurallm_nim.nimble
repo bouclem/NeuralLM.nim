@@ -9,3 +9,8 @@ srcDir        = "src"
 # Dependencies
 
 requires "nim >= 2.4.2"
+
+# Tasks
+
+task test, "Run the test suite":
+  exec "nim c -r --path:src tests/all.nim"
