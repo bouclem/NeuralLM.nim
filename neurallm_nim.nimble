@@ -1,6 +1,6 @@
 # Package
 
-version       = "0.1.0"
+version       = "0.0.1"
 author        = "Sqersters"
 description   = "A neural network / language model library written fully from scratch in Nim"
 license       = "BSD-3-Clause"
