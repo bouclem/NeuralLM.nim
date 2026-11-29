@@ -1,12 +1,12 @@
 # NeuralLM.nim
 
-A neural network / language model project written fully from scratch in Nim.
+A Nim library written fully from scratch.
 
 **Owner:** Sqersters
 
 ## About
 
-NeuralLM.nim is built fully from scratch in Nim. It does not copy or reimplement existing libraries - instead it takes ideas and inspiration from them while making its own design decisions:
+NeuralLM.nim does not copy or reimplement existing libraries - instead it takes ideas and inspiration from them while making its own design decisions:
 
 - **PyTorch** - inspiration for tensor operations and autograd
 - **llama.cpp** - inspiration for efficient LLM inference
